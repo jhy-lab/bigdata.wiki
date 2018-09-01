@@ -1,4 +1,5 @@
 # 정하영 (Hayeong Jeong, 鄭蝦榮)
+![](https://avatars0.githubusercontent.com/u/42881355?s=400&amp;u=22a51215d5eb726ab924dee18fcfe46f25fa89e6&amp;v=4)
 
 ## 현직 (Current Position)
 경남대학교 UOK LINC+사업단 조교수
