@@ -97,7 +97,7 @@ AutoCAD, GIS, Fortran, Perl Scripting, Cygwin, R Project, SPSS, Excel, Access, G
 8. 정하영, 이태헌, 김나랑 (2018) 위기지역 혁신 거버넌스, 만타.
 
 
-서적(Book Chapters) (편)
+## 서적(Book Chapters) (편)
 1. Kobayashi, K., Onishi M., and Jeong, H. (2014) “Entrepreneur urban policies and regional learning governance”, in: Karlsson, C., Johansson, B., and Stough, R. (eds.) Agglomeration, Clusters and Entrepreneurship: Studies in Regional Economic Development, chapter 6, Edward Elgar Publisher. 
 2. Hatori, T., Jeong, H., and Kobayashi, K. (2014) “Regional learning and trust formation”, in: Karlsson, C., and others (eds.), Knowledge, Innovation and Space, chapter 8, Edward Elgar Publisher. 
 3. Prayitno, G., Matsushima, K., Jeong, H., and Kobayashi, K. (2014) “Social capital and migration in rural area: a case of Malang regency, Indonesia”, in Kobayashi, K., Westlund, H. and Jeong, H. (eds.) (2014) Social Capital and Development Trends in Rural Areas, Vol.9, MARG. 
