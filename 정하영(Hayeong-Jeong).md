@@ -132,7 +132,7 @@ AutoCAD, GIS, Fortran, Perl Scripting, Cygwin, R Project, SPSS, Excel, Access, G
 32. Kobayashi, K., Hatori, T., and Jeong, H. (2008) “The benefit and cost allocation of the conservation projects of a rural landscape”, in: Kobayashi, K., Westin, L., and Westlind, H.(eds.) Social Capital and Development Trends in Rural Areas Vol.3, pp.139-148, MARG. 
 33. Hatori, T., Kobayashi, K., and Jeong, H. (2008) “Third party reviews and trust formation in forest management”, in: Kobayashi, K., Westin, L., and Westlund, H. (eds.) Social Capital and Development Trends in Rural Areas Vol.3, pp.117-126, MARG. 
 
-학술지(14편)
+## 학술지 (Journals) (14편)
 1. 이태헌, 정하영, 홍순구(2017.11) 공동창조(Co-creation)기반의 공공미술사업을 통한 지역혁신 효과분석: 부산 다대포 홍티아트센터의 사례, 지방정부연구,21권, 3호, pp.475-494.(KCI)
 2. 정하영, 이태헌, 홍순구(2017.05) 공공서비스의 수요대응성 향상을 위한 전자민원 코퍼스 분석: 부산시 사례를 중심으로, 지방정부연구, 21권, 1호, pp.423-436.(KCI)
 3. Lee, T.H, Hong, S.G., and Jeong, H. (2017.03) “A corpus-based discourse analysis of news media on the Busan seawater desalination plant”, Advanced Science Letters, Vol.23, No.3, pp. 1660-1667. (SCOPUS)
@@ -149,7 +149,7 @@ AutoCAD, GIS, Fortran, Perl Scripting, Cygwin, R Project, SPSS, Excel, Access, G
 14. Hatori, T., Kobayashi, K., and Jeong, H. (2008) “The open public debate and the impacts upon trust formation”, JSCE Journal of Infrastructure Planning and Management D, Vol.64 No.2 pp.148-169. (in Japanese)
 
 
-학회 프로시딩(26편) (NON-REFFERED CONFERENCE PROCEEDINGS) 
+# 학회 프로시딩(26편) (REFFERED CONFERENCE PROCEEDINGS) 
 1. Corrales Barboza, F., Jeong, H., Kobayashi, K., and Shiramatsu, S. (2013) “An ontology-based computational framework for analyzing public opinion framing in news media”, Proceedings of the IEEE Systems, Man, and Cybernetics Conference, Session of Conflict Resolution, Manchester, UK, 13-16 October.
 2. Baek, S., Jeong, H., and Kobayashi, K. (2013) “Disaster anxiety measurement and corpus-based content analysis of crisis communication”, Proceedings of the IEEE Systems, Man, and Cybernetics Conference, Session of Conflict Resolution, Manchester, UK, 13-16 October.
 3. Jeong, H. and Kobayashi, K. (2012) “Social capital for sustainable rural regions: the role of voluntary association-mediated public service”, Proceedings of the 8th International Conference on Multi-National Joint Venture for Construction Wroks, Hanbat National University, Daejeong, Korea, Republic of., 12-13 November.
@@ -177,7 +177,7 @@ AutoCAD, GIS, Fortran, Perl Scripting, Cygwin, R Project, SPSS, Excel, Access, G
 25. Hatori, T., Kobayashi, K., and Jeong, H. (2006) “Third party reviews and trust formation in forest management”, Proceedings of the 2nd International Conference on Multi-national Joint Venture for Construction Works, pp. 51-59. Hanoi, Vietnam, 28-29 September.
 26. Jeong, H., Yoon, S. and Lee, K. (2002) “A study on the optimum population size in Busan using quality of life index”, Korean Planners Association, pp.119-213. (in Korean)
 
-학술대회 프로시딩( 편) (NON-REFFERED)
+## 학술대회 프로시딩( 편) (NON-REFFERED CONFERENCE PROCEEDINGS)
 1. Baek, S., Jeong, H., and Kobayashi, K. (2013) “Anxiety measurement and effect of crisis communication in disaster”, Proceedings of the 48th annual conference of the Japan Society of Civil Engineers, Infrastructure Planning and Management, CD-ROM. (in Japanese)
 2. Uno, T., Jeong, H., Matsushima, K., and Kobayashi, K. (2013) “Community Planning and Identity” Proceedings of the 48th annual conference of the Japan Society of Civil Engineers, Infrastructure Planning and Management, CD-ROM. (in Japanese)
 3. Jeong, H., Matsushima, K., Kobayashi, K., (2013) “Identity and community actions in marginal rural area”, Proceedings of the IGU Kyoto Regional Conference, Kyoto, Aug 05, 2013.
